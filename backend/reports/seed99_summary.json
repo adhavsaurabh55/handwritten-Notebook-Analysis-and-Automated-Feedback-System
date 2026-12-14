@@ -1,0 +1,37 @@
+{
+  "records": 1206,
+  "splits": {
+    "train": 927,
+    "val": 110,
+    "test": 169
+  },
+  "by_subject": {
+    "english": 336,
+    "maths": 434,
+    "evs": 436
+  },
+  "by_max_marks": {
+    "1": 339,
+    "2": 315,
+    "3": 240,
+    "5": 312
+  },
+  "by_variant": {
+    "correct_full": 177,
+    "conceptual_error": 154,
+    "irrelevant_added": 151,
+    "unrelated": 115,
+    "blank": 66,
+    "spelling_mistakes": 79,
+    "extra_valid_detail": 77,
+    "partial": 118,
+    "correct_reworded": 122,
+    "half_stated": 74,
+    "incomplete": 73
+  },
+  "by_source_kind": {
+    "cloze": 339,
+    "synthetic": 867
+  },
+  "labels": "rubric-derived (construction), not human-teacher labels"
+}

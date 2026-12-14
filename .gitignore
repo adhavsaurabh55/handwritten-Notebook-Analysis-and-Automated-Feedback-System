@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+venv_old/
+.pytest_cache/
+.coverage
+# Environment / secrets
+.env
+*.env
+!*.env.example
+# Local runtime data (database, uploads, syllabus index, JWT secret, downloaded models)
+backend/storage/
+backend/models/*
+!backend/models/.gitkeep
+backend/data/*
+!backend/data/teacher_dataset/
+backend/backup_src/
+backend/backup_src_v2/
+backend/debug_crops/
+backend/debug_crops.zip
+# Node
+node_modules/
+frontend/dist/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.err

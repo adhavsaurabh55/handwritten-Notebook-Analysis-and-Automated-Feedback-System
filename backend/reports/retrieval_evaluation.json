@@ -1,0 +1,47 @@
+{
+  "questions": 417,
+  "encoder": "hashing-1024-v1",
+  "search_backend": "faiss",
+  "retrieval": {
+    "with_chapter_hint": {
+      "source_hit@1": 0.271,
+      "source_pdf_hit@1": 0.9137,
+      "source_hit@3": 0.542,
+      "source_pdf_hit@3": 0.9568,
+      "source_hit@4": 0.6283,
+      "source_pdf_hit@4": 0.9592,
+      "source_hit@5": 0.6811,
+      "source_pdf_hit@5": 0.9616
+    },
+    "no_hint": {
+      "source_hit@1": 0.3885,
+      "source_pdf_hit@1": 0.8609,
+      "source_hit@3": 0.6427,
+      "source_pdf_hit@3": 0.9329,
+      "source_hit@4": 0.7266,
+      "source_pdf_hit@4": 0.9424,
+      "source_hit@5": 0.7746,
+      "source_pdf_hit@5": 0.9496
+    }
+  },
+  "subject_accuracy": 0.9592,
+  "chapter_accuracy": 0.8993,
+  "by_question_type_source_hit@4_with_hint": {
+    "long": {
+      "questions": 89,
+      "hit": 0.4494
+    },
+    "medium": {
+      "questions": 78,
+      "hit": 0.4872
+    },
+    "short": {
+      "questions": 109,
+      "hit": 0.5413
+    },
+    "very_short": {
+      "questions": 141,
+      "hit": 0.8865
+    }
+  }
+}

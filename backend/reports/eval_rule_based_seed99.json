@@ -1,0 +1,338 @@
+{
+  "records": 1140,
+  "models": {
+    "rule_based": {
+      "rag": {
+        "cases": 1140,
+        "graded": 1140,
+        "failed": 0,
+        "valid_output_rate": 1.0,
+        "mae_marks": 0.433,
+        "rmse_marks": 0.822,
+        "mae_percent_of_max": 18.25,
+        "exact_agreement": 0.5912,
+        "within_half_mark": 0.7167,
+        "within_one_mark": 0.9351,
+        "bias_marks": -0.054,
+        "exceeded_max": 0,
+        "partial_credit_cases": 505,
+        "partial_credit_spearman": 0.5915,
+        "mean_seconds_per_answer": 0.019,
+        "p95_seconds_per_answer": 0.041,
+        "peak_gpu_gb": null,
+        "by_max_marks": {
+          "1": {
+            "cases": 300,
+            "mae_marks": 0.277,
+            "within_one_mark": 1.0
+          },
+          "2": {
+            "cases": 300,
+            "mae_marks": 0.312,
+            "within_one_mark": 0.997
+          },
+          "3": {
+            "cases": 240,
+            "mae_marks": 0.463,
+            "within_one_mark": 0.879
+          },
+          "5": {
+            "cases": 300,
+            "mae_marks": 0.688,
+            "within_one_mark": 0.853
+          }
+        },
+        "by_subject": {
+          "english": {
+            "cases": 329,
+            "mae_marks": 0.401,
+            "within_one_mark": 0.96
+          },
+          "evs": {
+            "cases": 403,
+            "mae_marks": 0.424,
+            "within_one_mark": 0.926
+          },
+          "maths": {
+            "cases": 408,
+            "mae_marks": 0.468,
+            "within_one_mark": 0.924
+          }
+        },
+        "by_variant": {
+          "blank": {
+            "cases": 59,
+            "mae_marks": 0.0,
+            "within_one_mark": 1.0
+          },
+          "conceptual_error": {
+            "cases": 156,
+            "mae_marks": 0.625,
+            "within_one_mark": 0.974
+          },
+          "correct_full": {
+            "cases": 155,
+            "mae_marks": 0.245,
+            "within_one_mark": 0.961
+          },
+          "correct_reworded": {
+            "cases": 136,
+            "mae_marks": 0.783,
+            "within_one_mark": 0.882
+          },
+          "extra_valid_detail": {
+            "cases": 73,
+            "mae_marks": 0.199,
+            "within_one_mark": 0.986
+          },
+          "half_stated": {
+            "cases": 67,
+            "mae_marks": 0.694,
+            "within_one_mark": 0.806
+          },
+          "incomplete": {
+            "cases": 74,
+            "mae_marks": 0.291,
+            "within_one_mark": 0.892
+          },
+          "irrelevant_added": {
+            "cases": 142,
+            "mae_marks": 0.408,
+            "within_one_mark": 0.915
+          },
+          "partial": {
+            "cases": 119,
+            "mae_marks": 0.525,
+            "within_one_mark": 0.882
+          },
+          "spelling_mistakes": {
+            "cases": 70,
+            "mae_marks": 0.629,
+            "within_one_mark": 1.0
+          },
+          "unrelated": {
+            "cases": 89,
+            "mae_marks": 0.056,
+            "within_one_mark": 1.0
+          }
+        },
+        "samples": [
+          {
+            "id": "ex00605",
+            "gold": 1.0,
+            "pred": 0.5,
+            "max": 1,
+            "justification": "Awarded 0.5 of 1: 1 key idea(s) matched, 3 missing, 0 flagged.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00736",
+            "gold": 0.0,
+            "pred": 0.0,
+            "max": 1,
+            "justification": "Awarded 0 of 1: 0 key idea(s) matched, 4 missing, 0 flagged.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00612",
+            "gold": 0.0,
+            "pred": 0.0,
+            "max": 1,
+            "justification": "Awarded 0 of 1: 0 key idea(s) matched, 3 missing, 0 flagged.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00836",
+            "gold": 0.5,
+            "pred": 1.0,
+            "max": 1,
+            "justification": "Awarded 1 of 1: 1 key idea(s) matched, 0 missing, 1 flagged.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00658",
+            "gold": 0.0,
+            "pred": 0.0,
+            "max": 1,
+            "justification": "No answer text was available, so no marks could be awarded.",
+            "grader": "none"
+          },
+          {
+            "id": "ex00762",
+            "gold": 1.0,
+            "pred": 0.0,
+            "max": 1,
+            "justification": "Awarded 0 of 1: 0 key idea(s) matched, 4 missing, 0 flagged.",
+            "grader": "heuristic"
+          }
+        ]
+      },
+      "oracle": {
+        "cases": 1140,
+        "graded": 1140,
+        "failed": 0,
+        "valid_output_rate": 1.0,
+        "mae_marks": 0.28,
+        "rmse_marks": 0.528,
+        "mae_percent_of_max": 12.99,
+        "exact_agreement": 0.6561,
+        "within_half_mark": 0.8237,
+        "within_one_mark": 0.9763,
+        "bias_marks": 0.184,
+        "exceeded_max": 0,
+        "partial_credit_cases": 505,
+        "partial_credit_spearman": 0.6258,
+        "mean_seconds_per_answer": 0.009,
+        "p95_seconds_per_answer": 0.015,
+        "peak_gpu_gb": null,
+        "by_max_marks": {
+          "1": {
+            "cases": 300,
+            "mae_marks": 0.22,
+            "within_one_mark": 1.0
+          },
+          "2": {
+            "cases": 300,
+            "mae_marks": 0.247,
+            "within_one_mark": 0.997
+          },
+          "3": {
+            "cases": 240,
+            "mae_marks": 0.285,
+            "within_one_mark": 0.963
+          },
+          "5": {
+            "cases": 300,
+            "mae_marks": 0.37,
+            "within_one_mark": 0.943
+          }
+        },
+        "by_subject": {
+          "english": {
+            "cases": 329,
+            "mae_marks": 0.258,
+            "within_one_mark": 0.982
+          },
+          "evs": {
+            "cases": 403,
+            "mae_marks": 0.278,
+            "within_one_mark": 0.978
+          },
+          "maths": {
+            "cases": 408,
+            "mae_marks": 0.3,
+            "within_one_mark": 0.971
+          }
+        },
+        "by_variant": {
+          "blank": {
+            "cases": 59,
+            "mae_marks": 0.0,
+            "within_one_mark": 1.0
+          },
+          "conceptual_error": {
+            "cases": 156,
+            "mae_marks": 0.603,
+            "within_one_mark": 1.0
+          },
+          "correct_full": {
+            "cases": 155,
+            "mae_marks": 0.0,
+            "within_one_mark": 1.0
+          },
+          "correct_reworded": {
+            "cases": 136,
+            "mae_marks": 0.004,
+            "within_one_mark": 1.0
+          },
+          "extra_valid_detail": {
+            "cases": 73,
+            "mae_marks": 0.226,
+            "within_one_mark": 1.0
+          },
+          "half_stated": {
+            "cases": 67,
+            "mae_marks": 0.582,
+            "within_one_mark": 0.97
+          },
+          "incomplete": {
+            "cases": 74,
+            "mae_marks": 0.385,
+            "within_one_mark": 0.892
+          },
+          "irrelevant_added": {
+            "cases": 142,
+            "mae_marks": 0.408,
+            "within_one_mark": 0.944
+          },
+          "partial": {
+            "cases": 119,
+            "mae_marks": 0.366,
+            "within_one_mark": 0.924
+          },
+          "spelling_mistakes": {
+            "cases": 70,
+            "mae_marks": 0.564,
+            "within_one_mark": 1.0
+          },
+          "unrelated": {
+            "cases": 89,
+            "mae_marks": 0.0,
+            "within_one_mark": 1.0
+          }
+        },
+        "samples": [
+          {
+            "id": "ex00605",
+            "gold": 1.0,
+            "pred": 1.0,
+            "max": 1,
+            "justification": "1 full-credit, 0 half-credit and 0 missing point(s) out of 1; 0 unsupported statement(s); 0 arithmetic error(s). Total 1/1.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00736",
+            "gold": 0.0,
+            "pred": 0.0,
+            "max": 1,
+            "justification": "0 full-credit, 0 half-credit and 1 missing point(s) out of 1; 0 unsupported statement(s); 0 arithmetic error(s). Total 0/1.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00612",
+            "gold": 0.0,
+            "pred": 0.0,
+            "max": 1,
+            "justification": "0 full-credit, 0 half-credit and 1 missing point(s) out of 1; 0 unsupported statement(s); 0 arithmetic error(s). Total 0/1.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00836",
+            "gold": 0.5,
+            "pred": 1.0,
+            "max": 1,
+            "justification": "1 full-credit, 0 half-credit and 0 missing point(s) out of 1; 0 unsupported statement(s); 0 arithmetic error(s). Total 1/1.",
+            "grader": "heuristic"
+          },
+          {
+            "id": "ex00658",
+            "gold": 0.0,
+            "pred": 0.0,
+            "max": 1,
+            "justification": "No answer text was available, so no marks could be awarded.",
+            "grader": "none"
+          },
+          {
+            "id": "ex00762",
+            "gold": 1.0,
+            "pred": 1.0,
+            "max": 1,
+            "justification": "1 full-credit, 0 half-credit and 0 missing point(s) out of 1; 0 unsupported statement(s); 0 arithmetic error(s). Total 1/1.",
+            "grader": "heuristic"
+          }
+        ]
+      }
+    }
+  },
+  "unavailable": {}
+}

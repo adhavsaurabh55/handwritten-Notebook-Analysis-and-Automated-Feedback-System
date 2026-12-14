@@ -1,0 +1,472 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 97,
+  "stats": {
+    "records": 1208,
+    "questions": 224,
+    "by_subject": {
+      "evs": 432,
+      "maths": 413,
+      "english": 363
+    },
+    "by_max_marks": {
+      "1": 341,
+      "2": 315,
+      "3": 240,
+      "5": 312
+    },
+    "by_question_type": {
+      "very_short": 341,
+      "medium": 240,
+      "short": 315,
+      "long": 312
+    },
+    "by_variant": {
+      "correct_reworded": 138,
+      "conceptual_error": 154,
+      "irrelevant_added": 147,
+      "partial": 118,
+      "correct_full": 171,
+      "extra_valid_detail": 73,
+      "spelling_mistakes": 72,
+      "blank": 72,
+      "unrelated": 114,
+      "incomplete": 70,
+      "half_stated": 79
+    },
+    "by_mark_fraction": {
+      "0.0": 253,
+      "0.1": 5,
+      "0.17": 8,
+      "0.2": 37,
+      "0.25": 26,
+      "0.3": 5,
+      "0.33": 36,
+      "0.4": 17,
+      "0.5": 196,
+      "0.6": 13,
+      "0.67": 43,
+      "0.7": 10,
+      "0.75": 24,
+      "0.8": 48,
+      "0.83": 23,
+      "0.9": 20,
+      "1.0": 444
+    },
+    "reference_words_by_max_marks": {
+      "1": {
+        "min": 1,
+        "max": 1
+      },
+      "2": {
+        "min": 12,
+        "max": 51
+      },
+      "3": {
+        "min": 30,
+        "max": 54
+      },
+      "5": {
+        "min": 45,
+        "max": 124
+      }
+    },
+    "student_answer_words": {
+      "min": 0,
+      "max": 132
+    }
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "example_id": "ex00095",
+      "warning": "near-identical answers with different marks (ex00095 vs ex00098)"
+    },
+    {
+      "example_id": "ex00098",
+      "warning": "near-identical answers with different marks (ex00098 vs ex00099)"
+    },
+    {
+      "example_id": "ex00134",
+      "warning": "near-identical answers with different marks (ex00134 vs ex00136)"
+    },
+    {
+      "example_id": "ex00149",
+      "warning": "near-identical answers with different marks (ex00149 vs ex00152)"
+    },
+    {
+      "example_id": "ex00151",
+      "warning": "near-identical answers with different marks (ex00151 vs ex00152)"
+    },
+    {
+      "example_id": "ex00155",
+      "warning": "near-identical answers with different marks (ex00155 vs ex00156)"
+    },
+    {
+      "example_id": "ex00155",
+      "warning": "near-identical answers with different marks (ex00155 vs ex00158)"
+    },
+    {
+      "example_id": "ex00170",
+      "warning": "near-identical answers with different marks (ex00170 vs ex00172)"
+    },
+    {
+      "example_id": "ex00200",
+      "warning": "near-identical answers with different marks (ex00200 vs ex00202)"
+    },
+    {
+      "example_id": "ex00200",
+      "warning": "near-identical answers with different marks (ex00200 vs ex00204)"
+    },
+    {
+      "example_id": "ex00202",
+      "warning": "near-identical answers with different marks (ex00202 vs ex00203)"
+    },
+    {
+      "example_id": "ex00203",
+      "warning": "near-identical answers with different marks (ex00203 vs ex00204)"
+    },
+    {
+      "example_id": "ex00206",
+      "warning": "near-identical answers with different marks (ex00206 vs ex00209)"
+    },
+    {
+      "example_id": "ex00222",
+      "warning": "near-identical answers with different marks (ex00222 vs ex00223)"
+    },
+    {
+      "example_id": "ex00223",
+      "warning": "near-identical answers with different marks (ex00223 vs ex00225)"
+    },
+    {
+      "example_id": "ex00234",
+      "warning": "near-identical answers with different marks (ex00234 vs ex00235)"
+    },
+    {
+      "example_id": "ex00255",
+      "warning": "near-identical answers with different marks (ex00255 vs ex00256)"
+    },
+    {
+      "example_id": "ex00395",
+      "warning": "near-identical answers with different marks (ex00395 vs ex00396)"
+    },
+    {
+      "example_id": "ex00396",
+      "warning": "near-identical answers with different marks (ex00396 vs ex00399)"
+    },
+    {
+      "example_id": "ex00431",
+      "warning": "near-identical answers with different marks (ex00431 vs ex00433)"
+    },
+    {
+      "example_id": "ex00437",
+      "warning": "near-identical answers with different marks (ex00437 vs ex00439)"
+    },
+    {
+      "example_id": "ex00451",
+      "warning": "near-identical answers with different marks (ex00451 vs ex00456)"
+    },
+    {
+      "example_id": "ex00451",
+      "warning": "near-identical answers with different marks (ex00451 vs ex00582)"
+    },
+    {
+      "example_id": "ex00454",
+      "warning": "near-identical answers with different marks (ex00454 vs ex00456)"
+    },
+    {
+      "example_id": "ex00454",
+      "warning": "near-identical answers with different marks (ex00454 vs ex00582)"
+    },
+    {
+      "example_id": "ex00457",
+      "warning": "near-identical answers with different marks (ex00457 vs ex00459)"
+    },
+    {
+      "example_id": "ex00459",
+      "warning": "near-identical answers with different marks (ex00459 vs ex00460)"
+    },
+    {
+      "example_id": "ex00474",
+      "warning": "near-identical answers with different marks (ex00474 vs ex00476)"
+    },
+    {
+      "example_id": "ex00474",
+      "warning": "near-identical answers with different marks (ex00474 vs ex00477)"
+    },
+    {
+      "example_id": "ex00631",
+      "warning": "near-identical answers with different marks (ex00631 vs ex00633)"
+    },
+    {
+      "example_id": "ex00633",
+      "warning": "near-identical answers with different marks (ex00633 vs ex00635)"
+    },
+    {
+      "example_id": "ex00647",
+      "warning": "near-identical answers with different marks (ex00647 vs ex00652)"
+    },
+    {
+      "example_id": "ex00649",
+      "warning": "near-identical answers with different marks (ex00649 vs ex00652)"
+    },
+    {
+      "example_id": "ex00663",
+      "warning": "near-identical answers with different marks (ex00663 vs ex00665)"
+    },
+    {
+      "example_id": "ex00663",
+      "warning": "near-identical answers with different marks (ex00663 vs ex00666)"
+    },
+    {
+      "example_id": "ex00702",
+      "warning": "near-identical answers with different marks (ex00702 vs ex00703)"
+    },
+    {
+      "example_id": "ex00731",
+      "warning": "near-identical answers with different marks (ex00731 vs ex00734)"
+    },
+    {
+      "example_id": "ex00733",
+      "warning": "near-identical answers with different marks (ex00733 vs ex00734)"
+    },
+    {
+      "example_id": "ex00742",
+      "warning": "near-identical answers with different marks (ex00742 vs ex00744)"
+    },
+    {
+      "example_id": "ex00742",
+      "warning": "near-identical answers with different marks (ex00742 vs ex00746)"
+    },
+    {
+      "example_id": "ex00758",
+      "warning": "near-identical answers with different marks (ex00758 vs ex00760)"
+    },
+    {
+      "example_id": "ex00758",
+      "warning": "near-identical answers with different marks (ex00758 vs ex00761)"
+    },
+    {
+      "example_id": "ex00779",
+      "warning": "near-identical answers with different marks (ex00779 vs ex00780)"
+    },
+    {
+      "example_id": "ex00780",
+      "warning": "near-identical answers with different marks (ex00780 vs ex00782)"
+    },
+    {
+      "example_id": "ex00790",
+      "warning": "near-identical answers with different marks (ex00790 vs ex00793)"
+    },
+    {
+      "example_id": "ex00791",
+      "warning": "near-identical answers with different marks (ex00791 vs ex00793)"
+    },
+    {
+      "example_id": "ex00840",
+      "warning": "near-identical answers with different marks (ex00840 vs ex00842)"
+    },
+    {
+      "example_id": "ex00843",
+      "warning": "near-identical answers with different marks (ex00843 vs ex00846)"
+    },
+    {
+      "example_id": "ex00852",
+      "warning": "near-identical answers with different marks (ex00852 vs ex00853)"
+    },
+    {
+      "example_id": "ex00868",
+      "warning": "near-identical answers with different marks (ex00868 vs ex00871)"
+    },
+    {
+      "example_id": "ex00868",
+      "warning": "near-identical answers with different marks (ex00868 vs ex00872)"
+    },
+    {
+      "example_id": "ex00869",
+      "warning": "near-identical answers with different marks (ex00869 vs ex00871)"
+    },
+    {
+      "example_id": "ex00869",
+      "warning": "near-identical answers with different marks (ex00869 vs ex00872)"
+    },
+    {
+      "example_id": "ex00880",
+      "warning": "near-identical answers with different marks (ex00880 vs ex00882)"
+    },
+    {
+      "example_id": "ex00905",
+      "warning": "near-identical answers with different marks (ex00905 vs ex00907)"
+    },
+    {
+      "example_id": "ex00907",
+      "warning": "near-identical answers with different marks (ex00907 vs ex00909)"
+    },
+    {
+      "example_id": "ex00934",
+      "warning": "near-identical answers with different marks (ex00934 vs ex00936)"
+    },
+    {
+      "example_id": "ex00960",
+      "warning": "near-identical answers with different marks (ex00960 vs ex00964)"
+    },
+    {
+      "example_id": "ex00962",
+      "warning": "near-identical answers with different marks (ex00962 vs ex00964)"
+    },
+    {
+      "example_id": "ex01006",
+      "warning": "near-identical answers with different marks (ex01006 vs ex01011)"
+    },
+    {
+      "example_id": "ex01013",
+      "warning": "near-identical answers with different marks (ex01013 vs ex01014)"
+    },
+    {
+      "example_id": "ex01013",
+      "warning": "near-identical answers with different marks (ex01013 vs ex01017)"
+    },
+    {
+      "example_id": "ex01019",
+      "warning": "near-identical answers with different marks (ex01019 vs ex01022)"
+    },
+    {
+      "example_id": "ex01019",
+      "warning": "near-identical answers with different marks (ex01019 vs ex01023)"
+    },
+    {
+      "example_id": "ex01020",
+      "warning": "near-identical answers with different marks (ex01020 vs ex01022)"
+    },
+    {
+      "example_id": "ex01020",
+      "warning": "near-identical answers with different marks (ex01020 vs ex01023)"
+    },
+    {
+      "example_id": "ex01034",
+      "warning": "near-identical answers with different marks (ex01034 vs ex01038)"
+    },
+    {
+      "example_id": "ex01036",
+      "warning": "near-identical answers with different marks (ex01036 vs ex01038)"
+    },
+    {
+      "example_id": "ex01041",
+      "warning": "near-identical answers with different marks (ex01041 vs ex01042)"
+    },
+    {
+      "example_id": "ex01041",
+      "warning": "near-identical answers with different marks (ex01041 vs ex01043)"
+    },
+    {
+      "example_id": "ex01041",
+      "warning": "near-identical answers with different marks (ex01041 vs ex01045)"
+    },
+    {
+      "example_id": "ex01042",
+      "warning": "near-identical answers with different marks (ex01042 vs ex01045)"
+    },
+    {
+      "example_id": "ex01043",
+      "warning": "near-identical answers with different marks (ex01043 vs ex01045)"
+    },
+    {
+      "example_id": "ex01064",
+      "warning": "near-identical answers with different marks (ex01064 vs ex01065)"
+    },
+    {
+      "example_id": "ex01099",
+      "warning": "near-identical answers with different marks (ex01099 vs ex01102)"
+    },
+    {
+      "example_id": "ex01115",
+      "warning": "near-identical answers with different marks (ex01115 vs ex01117)"
+    },
+    {
+      "example_id": "ex01117",
+      "warning": "near-identical answers with different marks (ex01117 vs ex01119)"
+    },
+    {
+      "example_id": "ex01126",
+      "warning": "near-identical answers with different marks (ex01126 vs ex01129)"
+    },
+    {
+      "example_id": "ex01127",
+      "warning": "near-identical answers with different marks (ex01127 vs ex01129)"
+    },
+    {
+      "example_id": "ex01130",
+      "warning": "near-identical answers with different marks (ex01130 vs ex01135)"
+    },
+    {
+      "example_id": "ex01132",
+      "warning": "near-identical answers with different marks (ex01132 vs ex01135)"
+    },
+    {
+      "example_id": "ex01136",
+      "warning": "near-identical answers with different marks (ex01136 vs ex01140)"
+    },
+    {
+      "example_id": "ex01140",
+      "warning": "near-identical answers with different marks (ex01140 vs ex01141)"
+    },
+    {
+      "example_id": "ex01143",
+      "warning": "near-identical answers with different marks (ex01143 vs ex01145)"
+    },
+    {
+      "example_id": "ex01143",
+      "warning": "near-identical answers with different marks (ex01143 vs ex01146)"
+    },
+    {
+      "example_id": "ex01171",
+      "warning": "near-identical answers with different marks (ex01171 vs ex01174)"
+    },
+    {
+      "example_id": "ex01172",
+      "warning": "near-identical answers with different marks (ex01172 vs ex01174)"
+    },
+    {
+      "example_id": "ex01176",
+      "warning": "near-identical answers with different marks (ex01176 vs ex01178)"
+    },
+    {
+      "example_id": "ex01177",
+      "warning": "near-identical answers with different marks (ex01177 vs ex01178)"
+    },
+    {
+      "example_id": "ex01188",
+      "warning": "near-identical answers with different marks (ex01188 vs ex01191)"
+    },
+    {
+      "example_id": "ex01190",
+      "warning": "near-identical answers with different marks (ex01190 vs ex01191)"
+    },
+    {
+      "example_id": "ex01193",
+      "warning": "near-identical answers with different marks (ex01193 vs ex01194)"
+    },
+    {
+      "example_id": "ex01197",
+      "warning": "near-identical answers with different marks (ex01197 vs ex01201)"
+    },
+    {
+      "example_id": "ex01201",
+      "warning": "near-identical answers with different marks (ex01201 vs ex01202)"
+    },
+    {
+      "example_id": "ex00986",
+      "warning": "near-duplicate question: 'What does this chapter tell us about letters? Answer in two '"
+    },
+    {
+      "example_id": "ex01012",
+      "warning": "near-duplicate question: 'Write a detailed answer on scooter using what you learnt in '"
+    },
+    {
+      "example_id": "ex01197",
+      "warning": "near-duplicate question: \"Explain in detail what the lesson 'Gilli Danda' says about p\""
+    }
+  ],
+  "grounding_checked": true
+}

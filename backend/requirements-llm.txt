@@ -1,0 +1,13 @@
+# --- Optional neural stack: handwriting OCR (TrOCR), semantic embeddings, Microsoft/Meta LLM graders + LoRA adapters ---
+-r requirements.txt
+torch>=2.2
+transformers>=4.44,<5
+accelerate>=0.30
+safetensors>=0.4
+sentencepiece>=0.2
+protobuf>=4.25
+peft>=0.12
+sentence-transformers>=3.0
+# 4-bit loading (QLoRA/inference on small GPUs such as a 16 GB T4). Linux + NVIDIA GPU only (Colab: yes).
+# On Windows install it separately, or use a machine with enough memory to load in fp16.
+bitsandbytes>=0.43; platform_system == "Linux"

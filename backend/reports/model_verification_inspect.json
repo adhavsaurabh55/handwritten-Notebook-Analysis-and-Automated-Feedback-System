@@ -1,0 +1,37 @@
+{
+  "created": "2026-12-01 06:45:00",
+  "results": [
+    {
+      "family": "microsoft",
+      "label": "Microsoft (Phi)",
+      "base_model": "microsoft/Phi-3.5-mini-instruct",
+      "adapter_dir": null,
+      "adapter": null,
+      "status": "missing",
+      "available": false,
+      "issues": [
+        "no adapter found; place it in backend/models/adapters/microsoft/ (or set MICROSOFT_ADAPTER_DIR)"
+      ],
+      "memory_gb": {
+        "fp16": 7.7,
+        "4bit": 2.8
+      }
+    },
+    {
+      "family": "meta",
+      "label": "Meta (Llama)",
+      "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+      "adapter_dir": null,
+      "adapter": null,
+      "status": "missing",
+      "available": false,
+      "issues": [
+        "no adapter found; place it in backend/models/adapters/meta/ (or set META_ADAPTER_DIR)"
+      ],
+      "memory_gb": {
+        "fp16": 16.1,
+        "4bit": 5.7
+      }
+    }
+  ]
+}
